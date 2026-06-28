@@ -149,5 +149,5 @@ enterprise-it-support-lab/
 ## Author
 
 **Akshay Kumar Surabathula**
-Cloud Support Engineer | AWS Certified Cloud Practitioner
+Aspiring Cloud Support Engineer | AWS Certified Cloud Practitioner
 [GitHub](https://github.com/Akshay-2222) · [LinkedIn](https://linkedin.com/in/akshay-kumar-surabathula)
